@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 41,
+  "successful_sources": 42,
   "partial_sources": 15,
-  "failed_sources": 41,
-  "total_raw_records": 328,
-  "total_deduped_records": 328,
-  "run_started_at_utc": "2026-11-22T09:41:14Z",
-  "run_finished_at_utc": "2026-11-22T09:42:13Z",
+  "failed_sources": 40,
+  "total_raw_records": 337,
+  "total_deduped_records": 337,
+  "run_started_at_utc": "2026-11-23T10:40:16Z",
+  "run_finished_at_utc": "2026-11-23T10:41:32Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -244,7 +244,7 @@
       "source_page": "https://www.imf.org/en/news/seminars",
       "status": "error",
       "record_count": 0,
-      "error": "429 Client Error: Too Many Requests for url: https://www.imf.org/en/news/seminars"
+      "error": "404 Client Error: Not Found for url: https://www.imf.org/en/news/seminars"
     },
     {
       "organization": "IMO Events",
@@ -264,7 +264,7 @@
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 18,
+      "record_count": 19,
       "error": ""
     },
     {
@@ -509,7 +509,7 @@
       "organization": "OSCE Events",
       "source_page": "https://www.osce.org/events",
       "status": "ok",
-      "record_count": 8,
+      "record_count": 9,
       "error": ""
     },
     {
@@ -564,9 +564,9 @@
     {
       "organization": "UNESCO General Conference",
       "source_page": "https://www.unesco.org/en/general-conference",
-      "status": "error",
-      "record_count": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "ok",
+      "record_count": 9,
+      "error": ""
     },
     {
       "organization": "WHO Governing Bodies",
