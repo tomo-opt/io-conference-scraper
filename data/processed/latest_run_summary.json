@@ -3,10 +3,10 @@
   "successful_sources": 42,
   "partial_sources": 15,
   "failed_sources": 40,
-  "total_raw_records": 337,
-  "total_deduped_records": 337,
-  "run_started_at_utc": "2026-11-23T10:40:16Z",
-  "run_finished_at_utc": "2026-11-23T10:41:32Z",
+  "total_raw_records": 339,
+  "total_deduped_records": 339,
+  "run_started_at_utc": "2026-11-24T12:22:47Z",
+  "run_finished_at_utc": "2026-11-24T12:23:59Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -264,7 +264,7 @@
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 19,
+      "record_count": 18,
       "error": ""
     },
     {
@@ -509,7 +509,7 @@
       "organization": "OSCE Events",
       "source_page": "https://www.osce.org/events",
       "status": "ok",
-      "record_count": 9,
+      "record_count": 10,
       "error": ""
     },
     {
@@ -558,7 +558,7 @@
       "organization": "Commonwealth Events",
       "source_page": "https://thecommonwealth.org/events",
       "status": "ok",
-      "record_count": 6,
+      "record_count": 8,
       "error": ""
     },
     {
