@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 42,
-  "partial_sources": 15,
-  "failed_sources": 40,
-  "total_raw_records": 339,
-  "total_deduped_records": 339,
-  "run_started_at_utc": "2026-11-24T12:22:47Z",
-  "run_finished_at_utc": "2026-11-24T12:23:59Z",
+  "successful_sources": 38,
+  "partial_sources": 14,
+  "failed_sources": 45,
+  "total_raw_records": 327,
+  "total_deduped_records": 327,
+  "run_started_at_utc": "2026-11-25T11:11:13Z",
+  "run_finished_at_utc": "2026-11-25T11:13:38Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -138,7 +138,7 @@
       "organization": "UN-Habitat Events",
       "source_page": "https://unhabitat.org/events",
       "status": "ok",
-      "record_count": 9,
+      "record_count": 10,
       "error": ""
     },
     {
@@ -207,9 +207,9 @@
     {
       "organization": "FAO Events",
       "source_page": "https://www.fao.org/events/en",
-      "status": "ok",
-      "record_count": 1,
-      "error": ""
+      "status": "error",
+      "record_count": 0,
+      "error": "HTTPSConnectionPool(host='www.fao.org', port=443): Read timed out. (read timeout=20)"
     },
     {
       "organization": "FAO Members Gateway Calendar",
@@ -291,9 +291,9 @@
     {
       "organization": "WHO Events",
       "source_page": "https://www.who.int/news-room/events",
-      "status": "ok",
-      "record_count": 6,
-      "error": ""
+      "status": "error",
+      "record_count": 0,
+      "error": "HTTPSConnectionPool(host='www.who.int', port=443): Read timed out. (read timeout=20)"
     },
     {
       "organization": "WIPO Meetings and Events",
@@ -347,9 +347,9 @@
     {
       "organization": "UNCTAD Meetings",
       "source_page": "https://unctad.org/meetings",
-      "status": "partial",
+      "status": "error",
       "record_count": 0,
-      "error": ""
+      "error": "403 Client Error: Forbidden for url: https://unctad.org/meetings"
     },
     {
       "organization": "UNHCR Events",
@@ -362,7 +362,7 @@
       "organization": "UNOPS Events",
       "source_page": "https://www.unops.org/events",
       "status": "ok",
-      "record_count": 3,
+      "record_count": 5,
       "error": ""
     },
     {
@@ -410,9 +410,9 @@
     {
       "organization": "UNSSC Events",
       "source_page": "https://www.unssc.org/events",
-      "status": "ok",
-      "record_count": 2,
-      "error": ""
+      "status": "error",
+      "record_count": 0,
+      "error": "HTTPSConnectionPool(host='www.unssc.org', port=443): Read timed out. (read timeout=20)"
     },
     {
       "organization": "UNRISD Events",
@@ -509,7 +509,7 @@
       "organization": "OSCE Events",
       "source_page": "https://www.osce.org/events",
       "status": "ok",
-      "record_count": 10,
+      "record_count": 9,
       "error": ""
     },
     {
@@ -558,7 +558,7 @@
       "organization": "Commonwealth Events",
       "source_page": "https://thecommonwealth.org/events",
       "status": "ok",
-      "record_count": 8,
+      "record_count": 9,
       "error": ""
     },
     {
@@ -571,9 +571,9 @@
     {
       "organization": "WHO Governing Bodies",
       "source_page": "https://www.who.int/about/governance",
-      "status": "ok",
-      "record_count": 6,
-      "error": ""
+      "status": "error",
+      "record_count": 0,
+      "error": "HTTPSConnectionPool(host='www.who.int', port=443): Read timed out. (read timeout=20)"
     },
     {
       "organization": "ILO Official Meetings Programme",
@@ -622,7 +622,7 @@
       "source_page": "https://unctad.org/events",
       "status": "error",
       "record_count": 0,
-      "error": "404 Client Error: Not Found for url: https://unctad.org/events"
+      "error": "403 Client Error: Forbidden for url: https://unctad.org/events"
     },
     {
       "organization": "FAO Regional Conferences",
