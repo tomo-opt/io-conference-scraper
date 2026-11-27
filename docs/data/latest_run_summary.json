@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 42,
+  "successful_sources": 43,
   "partial_sources": 14,
-  "failed_sources": 41,
-  "total_raw_records": 341,
-  "total_deduped_records": 341,
-  "run_started_at_utc": "2026-11-26T10:46:02Z",
-  "run_finished_at_utc": "2026-11-26T10:47:26Z",
+  "failed_sources": 40,
+  "total_raw_records": 355,
+  "total_deduped_records": 355,
+  "run_started_at_utc": "2026-11-27T10:46:33Z",
+  "run_finished_at_utc": "2026-11-27T10:47:45Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -138,7 +138,7 @@
       "organization": "UN-Habitat Events",
       "source_page": "https://unhabitat.org/events",
       "status": "ok",
-      "record_count": 8,
+      "record_count": 7,
       "error": ""
     },
     {
@@ -179,9 +179,9 @@
     {
       "organization": "UNESCAP Events",
       "source_page": "https://www.unescap.org/events",
-      "status": "error",
-      "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.unescap.org/events"
+      "status": "ok",
+      "record_count": 17,
+      "error": ""
     },
     {
       "organization": "UNECA Events",
@@ -264,7 +264,7 @@
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 20,
+      "record_count": 19,
       "error": ""
     },
     {
