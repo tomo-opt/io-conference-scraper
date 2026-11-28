@@ -3,10 +3,10 @@
   "successful_sources": 43,
   "partial_sources": 14,
   "failed_sources": 40,
-  "total_raw_records": 355,
-  "total_deduped_records": 355,
-  "run_started_at_utc": "2026-11-27T10:46:33Z",
-  "run_finished_at_utc": "2026-11-27T10:47:45Z",
+  "total_raw_records": 354,
+  "total_deduped_records": 354,
+  "run_started_at_utc": "2026-11-28T10:16:54Z",
+  "run_finished_at_utc": "2026-11-28T10:17:50Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -180,7 +180,7 @@
       "organization": "UNESCAP Events",
       "source_page": "https://www.unescap.org/events",
       "status": "ok",
-      "record_count": 17,
+      "record_count": 19,
       "error": ""
     },
     {
@@ -264,7 +264,7 @@
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 19,
+      "record_count": 18,
       "error": ""
     },
     {
@@ -467,7 +467,7 @@
       "organization": "OPCW Events",
       "source_page": "https://www.opcw.org/events",
       "status": "ok",
-      "record_count": 18,
+      "record_count": 16,
       "error": ""
     },
     {
