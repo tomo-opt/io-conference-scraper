@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
   "successful_sources": 43,
-  "partial_sources": 14,
-  "failed_sources": 40,
+  "partial_sources": 15,
+  "failed_sources": 39,
   "total_raw_records": 354,
   "total_deduped_records": 354,
-  "run_started_at_utc": "2026-11-28T10:16:54Z",
-  "run_finished_at_utc": "2026-11-28T10:17:50Z",
+  "run_started_at_utc": "2026-11-29T10:14:45Z",
+  "run_finished_at_utc": "2026-11-29T10:15:53Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -347,9 +347,9 @@
     {
       "organization": "UNCTAD Meetings",
       "source_page": "https://unctad.org/meetings",
-      "status": "error",
+      "status": "partial",
       "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://unctad.org/meetings"
+      "error": ""
     },
     {
       "organization": "UNHCR Events",
@@ -622,7 +622,7 @@
       "source_page": "https://unctad.org/events",
       "status": "error",
       "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://unctad.org/events"
+      "error": "404 Client Error: Not Found for url: https://unctad.org/events"
     },
     {
       "organization": "FAO Regional Conferences",
