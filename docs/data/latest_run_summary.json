@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 42,
+  "successful_sources": 43,
   "partial_sources": 14,
-  "failed_sources": 41,
+  "failed_sources": 40,
   "total_raw_records": 351,
   "total_deduped_records": 351,
-  "run_started_at_utc": "2026-11-30T11:28:42Z",
-  "run_finished_at_utc": "2026-11-30T11:29:49Z",
+  "run_started_at_utc": "2026-12-01T19:06:38Z",
+  "run_finished_at_utc": "2026-12-01T19:07:43Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -180,7 +180,7 @@
       "organization": "UNESCAP Events",
       "source_page": "https://www.unescap.org/events",
       "status": "ok",
-      "record_count": 19,
+      "record_count": 20,
       "error": ""
     },
     {
@@ -222,7 +222,7 @@
       "organization": "ICAO Meetings and Events",
       "source_page": "https://www.icao.int/events",
       "status": "ok",
-      "record_count": 13,
+      "record_count": 12,
       "error": ""
     },
     {
@@ -264,7 +264,7 @@
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 21,
+      "record_count": 19,
       "error": ""
     },
     {
@@ -362,7 +362,7 @@
       "organization": "UNOPS Events",
       "source_page": "https://www.unops.org/events",
       "status": "ok",
-      "record_count": 5,
+      "record_count": 3,
       "error": ""
     },
     {
@@ -509,7 +509,7 @@
       "organization": "OSCE Events",
       "source_page": "https://www.osce.org/events",
       "status": "ok",
-      "record_count": 9,
+      "record_count": 7,
       "error": ""
     },
     {
@@ -545,7 +545,7 @@
       "source_page": "https://www.oas.org/en/events/",
       "status": "error",
       "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.oas.org/en/events/"
+      "error": "403 Client Error: Forbidden for url: http://www.oas.org/en/events/calendar.asp"
     },
     {
       "organization": "APEC Events",
@@ -558,15 +558,15 @@
       "organization": "Commonwealth Events",
       "source_page": "https://thecommonwealth.org/events",
       "status": "ok",
-      "record_count": 8,
+      "record_count": 7,
       "error": ""
     },
     {
       "organization": "UNESCO General Conference",
       "source_page": "https://www.unesco.org/en/general-conference",
-      "status": "error",
-      "record_count": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "ok",
+      "record_count": 9,
+      "error": ""
     },
     {
       "organization": "WHO Governing Bodies",
