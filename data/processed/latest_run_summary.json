@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
   "successful_sources": 43,
-  "partial_sources": 14,
-  "failed_sources": 40,
-  "total_raw_records": 348,
-  "total_deduped_records": 348,
-  "run_started_at_utc": "2026-12-03T00:19:18Z",
-  "run_finished_at_utc": "2026-12-03T00:20:40Z",
+  "partial_sources": 15,
+  "failed_sources": 39,
+  "total_raw_records": 334,
+  "total_deduped_records": 334,
+  "run_started_at_utc": "2026-12-04T03:05:04Z",
+  "run_finished_at_utc": "2026-12-04T03:06:32Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -138,7 +138,7 @@
       "organization": "UN-Habitat Events",
       "source_page": "https://unhabitat.org/events",
       "status": "ok",
-      "record_count": 8,
+      "record_count": 7,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "organization": "UNESCAP Events",
       "source_page": "https://www.unescap.org/events",
       "status": "ok",
-      "record_count": 17,
+      "record_count": 14,
       "error": ""
     },
     {
@@ -264,7 +264,7 @@
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 19,
+      "record_count": 11,
       "error": ""
     },
     {
@@ -347,9 +347,9 @@
     {
       "organization": "UNCTAD Meetings",
       "source_page": "https://unctad.org/meetings",
-      "status": "error",
+      "status": "partial",
       "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://unctad.org/meetings"
+      "error": ""
     },
     {
       "organization": "UNHCR Events",
@@ -509,7 +509,7 @@
       "organization": "OSCE Events",
       "source_page": "https://www.osce.org/events",
       "status": "ok",
-      "record_count": 7,
+      "record_count": 6,
       "error": ""
     },
     {
@@ -558,7 +558,7 @@
       "organization": "Commonwealth Events",
       "source_page": "https://thecommonwealth.org/events",
       "status": "ok",
-      "record_count": 7,
+      "record_count": 6,
       "error": ""
     },
     {
@@ -622,7 +622,7 @@
       "source_page": "https://unctad.org/events",
       "status": "error",
       "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://unctad.org/events"
+      "error": "404 Client Error: Not Found for url: https://unctad.org/events"
     },
     {
       "organization": "FAO Regional Conferences",
