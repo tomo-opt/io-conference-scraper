@@ -3,10 +3,10 @@
   "successful_sources": 43,
   "partial_sources": 15,
   "failed_sources": 39,
-  "total_raw_records": 343,
-  "total_deduped_records": 343,
-  "run_started_at_utc": "2026-12-08T13:06:34Z",
-  "run_finished_at_utc": "2026-12-08T13:07:40Z",
+  "total_raw_records": 346,
+  "total_deduped_records": 346,
+  "run_started_at_utc": "2026-12-09T14:42:22Z",
+  "run_finished_at_utc": "2026-12-09T14:43:39Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -138,7 +138,7 @@
       "organization": "UN-Habitat Events",
       "source_page": "https://unhabitat.org/events",
       "status": "ok",
-      "record_count": 7,
+      "record_count": 12,
       "error": ""
     },
     {
@@ -180,7 +180,7 @@
       "organization": "UNESCAP Events",
       "source_page": "https://www.unescap.org/events",
       "status": "ok",
-      "record_count": 16,
+      "record_count": 13,
       "error": ""
     },
     {
@@ -264,7 +264,7 @@
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 16,
+      "record_count": 18,
       "error": ""
     },
     {
@@ -558,7 +558,7 @@
       "organization": "Commonwealth Events",
       "source_page": "https://thecommonwealth.org/events",
       "status": "ok",
-      "record_count": 6,
+      "record_count": 5,
       "error": ""
     },
     {
