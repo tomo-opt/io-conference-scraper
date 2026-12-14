@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 42,
+  "successful_sources": 43,
   "partial_sources": 15,
-  "failed_sources": 40,
-  "total_raw_records": 338,
-  "total_deduped_records": 338,
-  "run_started_at_utc": "2026-12-13T15:53:38Z",
-  "run_finished_at_utc": "2026-12-13T15:54:38Z",
+  "failed_sources": 39,
+  "total_raw_records": 347,
+  "total_deduped_records": 347,
+  "run_started_at_utc": "2026-12-14T17:14:58Z",
+  "run_finished_at_utc": "2026-12-14T17:16:26Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -256,15 +256,15 @@
     {
       "organization": "ITU Events Calendar",
       "source_page": "https://www.itu.int/en/events/pages/calendar-events.aspx",
-      "status": "error",
-      "record_count": 0,
-      "error": "500 Server Error: Internal Server Error for url: https://www.itu.int/en/events/pages/calendar-events.aspx"
+      "status": "ok",
+      "record_count": 9,
+      "error": ""
     },
     {
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 15,
+      "record_count": 16,
       "error": ""
     },
     {
@@ -509,7 +509,7 @@
       "organization": "OSCE Events",
       "source_page": "https://www.osce.org/events",
       "status": "ok",
-      "record_count": 5,
+      "record_count": 4,
       "error": ""
     },
     {
