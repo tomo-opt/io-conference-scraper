@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 42,
+  "successful_sources": 44,
   "partial_sources": 14,
-  "failed_sources": 41,
+  "failed_sources": 39,
   "total_raw_records": 352,
   "total_deduped_records": 352,
-  "run_started_at_utc": "2026-12-15T21:33:50Z",
-  "run_finished_at_utc": "2026-12-15T21:35:38Z",
+  "run_started_at_utc": "2026-12-16T13:25:03Z",
+  "run_finished_at_utc": "2026-12-16T13:26:40Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -102,9 +102,9 @@
     {
       "organization": "OCHA Events",
       "source_page": "https://www.unocha.org/events",
-      "status": "error",
-      "record_count": 0,
-      "error": "406 Client Error: Not Acceptable for url: https://www.unocha.org/events"
+      "status": "ok",
+      "record_count": 6,
+      "error": ""
     },
     {
       "organization": "UNDP Events",
@@ -200,9 +200,9 @@
     {
       "organization": "ESCWA Events",
       "source_page": "https://www.unescwa.org/events",
-      "status": "ok",
-      "record_count": 27,
-      "error": ""
+      "status": "error",
+      "record_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.unescwa.org/events"
     },
     {
       "organization": "FAO Events",
@@ -263,9 +263,9 @@
     {
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
-      "status": "error",
-      "record_count": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "ok",
+      "record_count": 17,
+      "error": ""
     },
     {
       "organization": "UNIDO Events",
@@ -347,22 +347,22 @@
     {
       "organization": "UNCTAD Meetings",
       "source_page": "https://unctad.org/meetings",
-      "status": "error",
+      "status": "partial",
       "record_count": 0,
-      "error": "HTTPSConnectionPool(host='unctad.org', port=443): Read timed out. (read timeout=20)"
+      "error": ""
     },
     {
       "organization": "UNHCR Events",
       "source_page": "https://www.unhcr.org/events",
       "status": "error",
       "record_count": 0,
-      "error": "404 Client Error: Not Found for url: https://www.unhcr.org/events"
+      "error": "403 Client Error: Forbidden for url: https://www.unhcr.org/events"
     },
     {
       "organization": "UNOPS Events",
       "source_page": "https://www.unops.org/events",
       "status": "ok",
-      "record_count": 5,
+      "record_count": 3,
       "error": ""
     },
     {
@@ -384,7 +384,7 @@
       "source_page": "https://www.unaids.org/en/events",
       "status": "error",
       "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.unaids.org/en/events"
+      "error": "404 Client Error: Not Found for url: https://www.unaids.org/en/events"
     },
     {
       "organization": "UNITAR Events",
@@ -564,9 +564,9 @@
     {
       "organization": "UNESCO General Conference",
       "source_page": "https://www.unesco.org/en/general-conference",
-      "status": "error",
-      "record_count": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "ok",
+      "record_count": 9,
+      "error": ""
     },
     {
       "organization": "WHO Governing Bodies",
@@ -592,9 +592,9 @@
     {
       "organization": "UNFCCC Conferences and Meetings",
       "source_page": "https://unfccc.int/process-and-meetings/conferences",
-      "status": "partial",
+      "status": "error",
       "record_count": 0,
-      "error": ""
+      "error": "404 Client Error: Not Found for url: https://unfccc.int/process-and-meetings/conferences"
     },
     {
       "organization": "WMO News, Events and Meetings",
