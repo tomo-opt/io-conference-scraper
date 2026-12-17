@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 44,
-  "partial_sources": 14,
-  "failed_sources": 39,
-  "total_raw_records": 352,
-  "total_deduped_records": 352,
-  "run_started_at_utc": "2026-12-16T13:25:03Z",
-  "run_finished_at_utc": "2026-12-16T13:26:40Z",
+  "successful_sources": 43,
+  "partial_sources": 13,
+  "failed_sources": 41,
+  "total_raw_records": 347,
+  "total_deduped_records": 347,
+  "run_started_at_utc": "2026-12-17T08:20:24Z",
+  "run_finished_at_utc": "2026-12-17T08:21:29Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -96,7 +96,7 @@
       "organization": "UN Office for Partnerships Events",
       "source_page": "https://www.un.org/partnerships/events",
       "status": "ok",
-      "record_count": 2,
+      "record_count": 4,
       "error": ""
     },
     {
@@ -347,9 +347,9 @@
     {
       "organization": "UNCTAD Meetings",
       "source_page": "https://unctad.org/meetings",
-      "status": "partial",
+      "status": "error",
       "record_count": 0,
-      "error": ""
+      "error": "403 Client Error: Forbidden for url: https://unctad.org/meetings"
     },
     {
       "organization": "UNHCR Events",
@@ -564,9 +564,9 @@
     {
       "organization": "UNESCO General Conference",
       "source_page": "https://www.unesco.org/en/general-conference",
-      "status": "ok",
-      "record_count": 9,
-      "error": ""
+      "status": "error",
+      "record_count": 0,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "organization": "WHO Governing Bodies",
@@ -622,7 +622,7 @@
       "source_page": "https://unctad.org/events",
       "status": "error",
       "record_count": 0,
-      "error": "HTTPSConnectionPool(host='unctad.org', port=443): Read timed out. (read timeout=20)"
+      "error": "403 Client Error: Forbidden for url: https://unctad.org/events"
     },
     {
       "organization": "FAO Regional Conferences",
