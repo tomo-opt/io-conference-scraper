@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 43,
-  "partial_sources": 13,
+  "successful_sources": 42,
+  "partial_sources": 14,
   "failed_sources": 41,
-  "total_raw_records": 347,
-  "total_deduped_records": 347,
-  "run_started_at_utc": "2026-12-17T08:20:24Z",
-  "run_finished_at_utc": "2026-12-17T08:21:29Z",
+  "total_raw_records": 343,
+  "total_deduped_records": 343,
+  "run_started_at_utc": "2026-12-18T08:05:55Z",
+  "run_finished_at_utc": "2026-12-18T08:07:29Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -95,8 +95,8 @@
     {
       "organization": "UN Office for Partnerships Events",
       "source_page": "https://www.un.org/partnerships/events",
-      "status": "ok",
-      "record_count": 4,
+      "status": "partial",
+      "record_count": 0,
       "error": ""
     },
     {
@@ -138,7 +138,7 @@
       "organization": "UN-Habitat Events",
       "source_page": "https://unhabitat.org/events",
       "status": "ok",
-      "record_count": 17,
+      "record_count": 18,
       "error": ""
     },
     {
@@ -264,7 +264,7 @@
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
       "status": "ok",
-      "record_count": 17,
+      "record_count": 16,
       "error": ""
     },
     {
