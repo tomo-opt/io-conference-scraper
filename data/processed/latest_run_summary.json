@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
   "successful_sources": 42,
-  "partial_sources": 14,
-  "failed_sources": 41,
-  "total_raw_records": 343,
-  "total_deduped_records": 343,
-  "run_started_at_utc": "2026-12-18T08:05:55Z",
-  "run_finished_at_utc": "2026-12-18T08:07:29Z",
+  "partial_sources": 13,
+  "failed_sources": 42,
+  "total_raw_records": 331,
+  "total_deduped_records": 331,
+  "run_started_at_utc": "2026-12-19T07:47:44Z",
+  "run_finished_at_utc": "2026-12-19T07:48:54Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -95,8 +95,8 @@
     {
       "organization": "UN Office for Partnerships Events",
       "source_page": "https://www.un.org/partnerships/events",
-      "status": "partial",
-      "record_count": 0,
+      "status": "ok",
+      "record_count": 4,
       "error": ""
     },
     {
@@ -263,9 +263,9 @@
     {
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
-      "status": "ok",
-      "record_count": 16,
-      "error": ""
+      "status": "error",
+      "record_count": 0,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "organization": "UNIDO Events",
