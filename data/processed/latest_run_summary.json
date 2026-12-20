@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 42,
+  "successful_sources": 44,
   "partial_sources": 13,
-  "failed_sources": 42,
-  "total_raw_records": 331,
-  "total_deduped_records": 331,
-  "run_started_at_utc": "2026-12-19T07:47:44Z",
-  "run_finished_at_utc": "2026-12-19T07:48:54Z",
+  "failed_sources": 40,
+  "total_raw_records": 352,
+  "total_deduped_records": 352,
+  "run_started_at_utc": "2026-12-20T07:58:27Z",
+  "run_finished_at_utc": "2026-12-20T07:59:48Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -263,9 +263,9 @@
     {
       "organization": "UNESCO Events",
       "source_page": "https://www.unesco.org/en/events",
-      "status": "error",
-      "record_count": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "ok",
+      "record_count": 15,
+      "error": ""
     },
     {
       "organization": "UNIDO Events",
@@ -509,7 +509,7 @@
       "organization": "OSCE Events",
       "source_page": "https://www.osce.org/events",
       "status": "ok",
-      "record_count": 3,
+      "record_count": 2,
       "error": ""
     },
     {
@@ -564,9 +564,9 @@
     {
       "organization": "UNESCO General Conference",
       "source_page": "https://www.unesco.org/en/general-conference",
-      "status": "error",
-      "record_count": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "ok",
+      "record_count": 9,
+      "error": ""
     },
     {
       "organization": "WHO Governing Bodies",
