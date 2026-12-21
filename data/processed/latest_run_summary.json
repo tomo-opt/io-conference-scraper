@@ -3,10 +3,10 @@
   "successful_sources": 44,
   "partial_sources": 13,
   "failed_sources": 40,
-  "total_raw_records": 352,
-  "total_deduped_records": 352,
-  "run_started_at_utc": "2026-12-20T07:58:27Z",
-  "run_finished_at_utc": "2026-12-20T07:59:48Z",
+  "total_raw_records": 354,
+  "total_deduped_records": 354,
+  "run_started_at_utc": "2026-12-21T08:46:39Z",
+  "run_finished_at_utc": "2026-12-21T08:47:45Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -180,7 +180,7 @@
       "organization": "UNESCAP Events",
       "source_page": "https://www.unescap.org/events",
       "status": "ok",
-      "record_count": 12,
+      "record_count": 14,
       "error": ""
     },
     {
