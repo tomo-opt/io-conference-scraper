@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 42,
+  "successful_sources": 41,
   "partial_sources": 13,
-  "failed_sources": 42,
-  "total_raw_records": 357,
-  "total_deduped_records": 357,
-  "run_started_at_utc": "2026-12-23T08:42:34Z",
-  "run_finished_at_utc": "2026-12-23T08:44:09Z",
+  "failed_sources": 43,
+  "total_raw_records": 351,
+  "total_deduped_records": 351,
+  "run_started_at_utc": "2026-12-24T08:44:56Z",
+  "run_finished_at_utc": "2026-12-24T08:45:50Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -82,7 +82,7 @@
       "organization": "UNDRR Events",
       "source_page": "https://www.undrr.org/events",
       "status": "ok",
-      "record_count": 14,
+      "record_count": 15,
       "error": ""
     },
     {
@@ -335,7 +335,7 @@
       "source_page": "https://www.ifc.org/en/events",
       "status": "error",
       "record_count": 0,
-      "error": "HTTPSConnectionPool(host='www.ifc.org', port=443): Read timed out. (read timeout=20)"
+      "error": "404 Client Error: Not Found for url: https://www.ifc.org/en/events"
     },
     {
       "organization": "IDA Events",
@@ -545,7 +545,7 @@
       "source_page": "https://www.oas.org/en/events/",
       "status": "error",
       "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.oas.org/en/events/"
+      "error": "403 Client Error: Forbidden for url: http://www.oas.org/en/events/calendar.asp"
     },
     {
       "organization": "APEC Events",
@@ -564,9 +564,9 @@
     {
       "organization": "UNESCO General Conference",
       "source_page": "https://www.unesco.org/en/general-conference",
-      "status": "ok",
-      "record_count": 9,
-      "error": ""
+      "status": "error",
+      "record_count": 0,
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "organization": "WHO Governing Bodies",
