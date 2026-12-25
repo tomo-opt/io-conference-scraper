@@ -5,8 +5,8 @@
   "failed_sources": 43,
   "total_raw_records": 351,
   "total_deduped_records": 351,
-  "run_started_at_utc": "2026-12-24T08:44:56Z",
-  "run_finished_at_utc": "2026-12-24T08:45:50Z",
+  "run_started_at_utc": "2026-12-25T08:55:45Z",
+  "run_finished_at_utc": "2026-12-25T08:57:21Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -545,7 +545,7 @@
       "source_page": "https://www.oas.org/en/events/",
       "status": "error",
       "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: http://www.oas.org/en/events/calendar.asp"
+      "error": "403 Client Error: Forbidden for url: https://www.oas.org/en/events/"
     },
     {
       "organization": "APEC Events",
