@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 41,
+  "successful_sources": 42,
   "partial_sources": 13,
-  "failed_sources": 43,
-  "total_raw_records": 351,
-  "total_deduped_records": 351,
-  "run_started_at_utc": "2026-12-25T08:55:45Z",
-  "run_finished_at_utc": "2026-12-25T08:57:21Z",
+  "failed_sources": 42,
+  "total_raw_records": 358,
+  "total_deduped_records": 358,
+  "run_started_at_utc": "2026-12-26T08:33:54Z",
+  "run_finished_at_utc": "2026-12-26T08:34:58Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -564,9 +564,9 @@
     {
       "organization": "UNESCO General Conference",
       "source_page": "https://www.unesco.org/en/general-conference",
-      "status": "error",
-      "record_count": 0,
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "ok",
+      "record_count": 9,
+      "error": ""
     },
     {
       "organization": "WHO Governing Bodies",
