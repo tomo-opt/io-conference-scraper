@@ -1,12 +1,12 @@
 {
   "total_sources": 97,
-  "successful_sources": 42,
+  "successful_sources": 43,
   "partial_sources": 13,
-  "failed_sources": 42,
-  "total_raw_records": 358,
-  "total_deduped_records": 358,
-  "run_started_at_utc": "2026-12-26T08:33:54Z",
-  "run_finished_at_utc": "2026-12-26T08:34:58Z",
+  "failed_sources": 41,
+  "total_raw_records": 359,
+  "total_deduped_records": 359,
+  "run_started_at_utc": "2026-12-27T08:43:09Z",
+  "run_finished_at_utc": "2026-12-27T08:44:02Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
@@ -277,9 +277,9 @@
     {
       "organization": "UN Tourism Events",
       "source_page": "https://www.unwto.org/events",
-      "status": "error",
-      "record_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://www.untourism.int/events"
+      "status": "ok",
+      "record_count": 2,
+      "error": ""
     },
     {
       "organization": "Universal Postal Union Events",
