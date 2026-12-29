@@ -5,8 +5,8 @@
   "failed_sources": 42,
   "total_raw_records": 359,
   "total_deduped_records": 359,
-  "run_started_at_utc": "2026-12-28T09:42:06Z",
-  "run_finished_at_utc": "2026-12-28T09:42:54Z",
+  "run_started_at_utc": "2026-12-29T09:25:35Z",
+  "run_finished_at_utc": "2026-12-29T09:26:37Z",
   "per_source_stats": [
     {
       "organization": "United Nations – Events and News",
